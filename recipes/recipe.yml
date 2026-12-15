@@ -50,6 +50,11 @@ modules:
   
   - type: dnf
     
+    repos:
+      keys:
+        - https://packages.microsoft.com/keys/microsoft.asc
+        - microsoft.asc
+    
     remove:
       packages:
         - rom-properties
