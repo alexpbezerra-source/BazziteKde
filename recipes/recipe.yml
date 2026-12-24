@@ -67,6 +67,7 @@ modules:
         - firefox 
         - firefox-l10n-pt-BR
         - gnome-boxes
+        - vlc
         
       
     
